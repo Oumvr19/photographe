@@ -1,0 +1,507 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Léa Voss — Photographe indépendante basée à Montréal. Portrait, Mode, Reportage urbain. Un regard brut, émotionnel et cinématographique.">
+    <meta name="keywords" content="photographe, portfolio, portrait, mode, urbain, Montréal, Léa Voss">
+    <meta name="author" content="Léa Voss">
+    <title>Léa Voss — Photographe | Portrait · Mode · Rue</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300;1,400&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Grain -->
+    <div class="grain"></div>
+
+    <!-- Cursor -->
+    <div class="cur" id="cur"></div>
+    <div class="cur-ring" id="cur-ring"></div>
+
+    <!-- Nav -->
+    <nav class="nav" id="nav">
+        <a href="#hero" class="nav-logo">Léa<span>Voss</span></a>
+        <div class="nav-center">
+            <ul class="nav-links">
+                <li><a href="#work">Travaux</a></li>
+                <li><a href="#about">À propos</a></li>
+                <li><a href="#pricing">Offres</a></li>
+            </ul>
+        </div>
+        <a href="#contact" class="nav-cta">Collaborer</a>
+        <button class="burger" id="burger" aria-label="Menu">
+            <span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mob-menu" id="mob-menu">
+        <div class="mob-menu-inner">
+            <ul>
+                <li><a href="#work"><span>01</span>Travaux</a></li>
+                <li><a href="#about"><span>02</span>À propos</a></li>
+                <li><a href="#pricing"><span>03</span>Offres</a></li>
+                <li><a href="#contact"><span>04</span>Collaborer</a></li>
+            </ul>
+            <div class="mob-menu-foot">
+                <p>"La lumière ne ment jamais."</p>
+                <div class="mob-menu-socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Behance</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero" id="hero">
+        <div class="hero-img-wrap">
+            <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=1920&q=80"
+                alt="Portrait cinématographique" class="hero-img" id="hero-img">
+        </div>
+        <div class="hero-overlay"></div>
+
+        <div class="hero-content">
+            <div class="hero-top">
+                <span class="hero-tag" id="hero-tag">Photographe — Montréal</span>
+            </div>
+            <div class="hero-title-wrap">
+                <h1 class="hero-title" id="hero-title">
+                    <span class="hero-line"><span class="hero-line-inner">Léa</span></span>
+                    <span class="hero-line"><span class="hero-line-inner">Voss</span></span>
+                </h1>
+            </div>
+            <div class="hero-bottom">
+                <p class="hero-desc">Portrait · Mode · Rue</p>
+                <p class="hero-quote">"La lumière<br>ne ment jamais."</p>
+            </div>
+        </div>
+
+        <div class="hero-scroll" id="hero-scroll">
+            <div class="hero-scroll-line"></div>
+            <span>Scroll</span>
+        </div>
+
+        <span class="hero-year">©2024</span>
+    </section>
+
+    <!-- ==================== MARQUEE ==================== -->
+    <div class="marquee">
+        <div class="marquee-track">
+            <span>Portrait</span><span class="sep">·</span>
+            <span>Mode</span><span class="sep">·</span>
+            <span>Reportage</span><span class="sep">·</span>
+            <span>Direction Artistique</span><span class="sep">·</span>
+            <span>Éditorial</span><span class="sep">·</span>
+            <span>Portrait</span><span class="sep">·</span>
+            <span>Mode</span><span class="sep">·</span>
+            <span>Reportage</span><span class="sep">·</span>
+            <span>Direction Artistique</span><span class="sep">·</span>
+            <span>Éditorial</span><span class="sep">·</span>
+        </div>
+    </div>
+
+    <!-- ==================== WORK / GALLERY ==================== -->
+    <section class="work" id="work">
+        <div class="work-header">
+            <div class="work-header-left reveal">
+                <span class="tag">Portfolio</span>
+                <h2>Travaux<br>sélectionnés</h2>
+            </div>
+            <div class="work-header-right reveal">
+                <p>"Chaque portrait est une confession."</p>
+            </div>
+        </div>
+
+        <div class="work-filters reveal">
+            <button class="filter active" data-filter="all">Tous</button>
+            <button class="filter" data-filter="portrait">Portrait</button>
+            <button class="filter" data-filter="mode">Mode</button>
+            <button class="filter" data-filter="urbain">Urbain</button>
+        </div>
+
+        <!-- Bento Grid -->
+        <div class="bento" id="bento">
+            <div class="bento-item bento-wide" data-cat="portrait" data-title="Lumière Intérieure"
+                data-desc="Portrait intimiste en lumière naturelle — Montréal, 2023">
+                <img src="https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?w=800&q=80" alt="Portrait femme" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Portrait</span>
+                    <h3>Lumière Intérieure</h3>
+                </div>
+            </div>
+            <div class="bento-item bento-tall" data-cat="mode" data-title="Silhouette Noire"
+                data-desc="Éditorial mode — Collaboration avec L'Officiel, 2023">
+                <img src="https://images.unsplash.com/photo-1558171813-4c088753af8f?w=600&q=80" alt="Mode éditorial" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Mode</span>
+                    <h3>Silhouette Noire</h3>
+                </div>
+            </div>
+            <div class="bento-item" data-cat="urbain" data-title="Néons & Pluie"
+                data-desc="Reportage urbain nocturne — Rue Sainte-Catherine, 2022">
+                <img src="https://images.unsplash.com/photo-1493210977798-4f655ac200a9?w=600&q=80" alt="Rue nocturne" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Urbain</span>
+                    <h3>Néons & Pluie</h3>
+                </div>
+            </div>
+            <div class="bento-item" data-cat="portrait" data-title="Regard Brut"
+                data-desc="Série Identités — Noir et blanc argentique, 2022">
+                <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=600&q=80" alt="Portrait homme" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Portrait</span>
+                    <h3>Regard Brut</h3>
+                </div>
+            </div>
+            <div class="bento-item bento-wide" data-cat="mode" data-title="Haute Couture"
+                data-desc="Shooting studio — Campagne automne/hiver, 2023">
+                <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?w=800&q=80" alt="Mode haute couture" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Mode</span>
+                    <h3>Haute Couture</h3>
+                </div>
+            </div>
+            <div class="bento-item bento-tall" data-cat="portrait" data-title="Âme Nue"
+                data-desc="Portrait émotionnel — Commande privée, 2023">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=600&q=80" alt="Portrait émotionnel" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Portrait</span>
+                    <h3>Âme Nue</h3>
+                </div>
+            </div>
+            <div class="bento-item" data-cat="urbain" data-title="Passage Souterrain"
+                data-desc="Métro de Montréal — Série architecture urbaine, 2021">
+                <img src="https://images.unsplash.com/photo-1517732306149-e8f829eb588a?w=600&q=80" alt="Architecture urbaine" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Urbain</span>
+                    <h3>Passage Souterrain</h3>
+                </div>
+            </div>
+            <div class="bento-item" data-cat="mode" data-title="Ombre & Lumière"
+                data-desc="Éditorial minimaliste — Direction artistique, 2022">
+                <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=80" alt="Mode minimaliste" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Mode</span>
+                    <h3>Ombre & Lumière</h3>
+                </div>
+            </div>
+            <div class="bento-item" data-cat="urbain" data-title="Solitude Urbaine"
+                data-desc="Le Vieux-Port au crépuscule — Montréal, 2023">
+                <img src="https://images.unsplash.com/photo-1476900966873-ab290e38e3f7?w=600&q=80" alt="Crépuscule urbain" loading="lazy">
+                <div class="bento-info">
+                    <span class="bento-cat">Urbain</span>
+                    <h3>Solitude Urbaine</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== ABOUT ==================== -->
+    <section class="about" id="about">
+        <!-- Header + Quote -->
+        <div class="about-header">
+            <div class="about-header-left reveal">
+                <span class="tag">À propos</span>
+                <h2>L'histoire<br>derrière<br>l'objectif</h2>
+            </div>
+            <div class="about-header-right reveal">
+                <blockquote>"Je ne photographie pas des gens. Je photographie ce qu'ils n'osent pas montrer."</blockquote>
+            </div>
+        </div>
+
+        <!-- Photo + Bio -->
+        <div class="about-hero reveal">
+            <div class="about-img">
+                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=800&q=80" alt="Léa Voss">
+                <div class="about-img-tag">
+                    <span>Montréal</span>
+                    <span>Depuis 2017</span>
+                </div>
+            </div>
+            <div class="about-bio">
+                <div class="about-bio-col">
+                    <h3>Mon histoire</h3>
+                    <p>Léa Voss est une photographe indépendante basée à Montréal, active depuis 2017. Son travail explore la vulnérabilité, l'identité et la beauté des instants ordinaires. Collaboratrice de plusieurs magazines et agences, elle développe un style reconnaissable : contrasté, intime, sans filtre superflu.</p>
+                </div>
+                <div class="about-bio-col">
+                    <h3>Ma philosophie</h3>
+                    <p>Je cherche ce que l'objectif voit, que l'œil ne sait pas nommer. Chaque séance est un dialogue silencieux. Je ne dirige pas mes sujets — je les écoute, et mon appareil traduit ce qu'ils murmurent sans parler.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats -->
+        <div class="about-stats reveal">
+            <div class="stat">
+                <span class="stat-num">7+</span>
+                <span class="stat-label">Années d'expérience</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num">200+</span>
+                <span class="stat-label">Projets réalisés</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num">15</span>
+                <span class="stat-label">Publications presse</span>
+            </div>
+            <div class="stat">
+                <span class="stat-num">12k</span>
+                <span class="stat-label">Visiteurs exposition</span>
+            </div>
+        </div>
+
+        <!-- Timeline -->
+        <div class="tl reveal">
+            <h3 class="tl-title">Parcours</h3>
+            <div class="tl-track">
+                <div class="tl-line"></div>
+                <div class="tl-item">
+                    <div class="tl-dot"></div>
+                    <span class="tl-year">2017</span>
+                    <h4>Premiers Shootings</h4>
+                    <p>Début portrait à Montréal. Développement du style personnel.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-dot"></div>
+                    <span class="tl-year">2019</span>
+                    <h4>Vogue FR</h4>
+                    <p>Publication dans l'édition française. Reconnaissance mode.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-dot"></div>
+                    <span class="tl-year">2022</span>
+                    <h4>Exposition Solo</h4>
+                    <p>"Regards Intimes" au Centre Phi. 12 000 visiteurs.</p>
+                </div>
+                <div class="tl-item">
+                    <div class="tl-dot"></div>
+                    <span class="tl-year">2024</span>
+                    <h4>Direction Artistique</h4>
+                    <p>Campagnes mode & publicité internationales.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Services with real icons -->
+        <div class="svc reveal">
+            <div class="svc-card">
+                <div class="svc-icon">
+                    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="24" cy="24" r="8"/>
+                        <circle cx="24" cy="24" r="3"/>
+                        <path d="M24 4v6m0 28v6M4 24h6m28 0h6"/>
+                        <path d="M9.86 9.86l4.24 4.24m19.8 19.8l4.24 4.24M9.86 38.14l4.24-4.24m19.8-19.8l4.24-4.24"/>
+                    </svg>
+                </div>
+                <h4>Portrait</h4>
+                <p>Capturer l'essence d'un instant, d'un regard, d'une émotion.</p>
+                <span class="svc-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+                        <path d="M7 17L17 7m0 0H7m10 0v10"/>
+                    </svg>
+                </span>
+            </div>
+            <div class="svc-card">
+                <div class="svc-icon">
+                    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M24 6l5.18 10.5L40.36 18l-8.18 7.97L34.36 37 24 31.5 13.64 37l2.18-11.03L7.64 18l11.18-1.5z"/>
+                    </svg>
+                </div>
+                <h4>Mode</h4>
+                <p>Direction artistique et photographie éditorial pour magazines et marques.</p>
+                <span class="svc-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+                        <path d="M7 17L17 7m0 0H7m10 0v10"/>
+                    </svg>
+                </span>
+            </div>
+            <div class="svc-card">
+                <div class="svc-icon">
+                    <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="6" y="10" width="36" height="24" rx="3"/>
+                        <circle cx="24" cy="22" r="7"/>
+                        <circle cx="24" cy="22" r="3"/>
+                        <path d="M14 10V7h6v3m8 0V7h6v3"/>
+                    </svg>
+                </div>
+                <h4>Reportage</h4>
+                <p>Documentaire urbain, récit visuel, photojournalisme artistique.</p>
+                <span class="svc-arrow">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" width="16" height="16">
+                        <path d="M7 17L17 7m0 0H7m10 0v10"/>
+                    </svg>
+                </span>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRICING ==================== -->
+    <section class="pricing" id="pricing">
+        <div class="pricing-header reveal">
+            <span class="tag">Offres</span>
+            <h2>Services &<br>Tarifs</h2>
+            <p class="pricing-sub">"Je cherche ce que l'objectif voit, que l'œil ne sait pas nommer."</p>
+        </div>
+
+        <div class="pricing-grid">
+            <div class="price-card reveal">
+                <div class="price-card-top">
+                    <span class="price-tier">Essentiel</span>
+                    <h3>Instant</h3>
+                </div>
+                <div class="price-amount">350<span>€</span></div>
+                <ul>
+                    <li>1 heure de shooting</li>
+                    <li>10 photos retouchées</li>
+                    <li>Galerie privée en ligne</li>
+                    <li>Livraison sous 7 jours</li>
+                </ul>
+                <a href="#contact" class="btn">Réserver</a>
+            </div>
+
+            <div class="price-card featured reveal">
+                <div class="price-badge">Populaire</div>
+                <div class="price-card-top">
+                    <span class="price-tier">Signature</span>
+                    <h3>Signature</h3>
+                </div>
+                <div class="price-amount">800<span>€</span></div>
+                <ul>
+                    <li>Demi-journée de shooting</li>
+                    <li>30 photos retouchées</li>
+                    <li>Direction artistique incluse</li>
+                    <li>Galerie privée en ligne</li>
+                    <li>Livraison sous 14 jours</li>
+                </ul>
+                <a href="#contact" class="btn btn-fill">Réserver</a>
+            </div>
+
+            <div class="price-card reveal">
+                <div class="price-card-top">
+                    <span class="price-tier">Premium</span>
+                    <h3>Édition</h3>
+                </div>
+                <div class="price-amount">Sur devis</div>
+                <ul>
+                    <li>Journée complète</li>
+                    <li>Photos illimitées</li>
+                    <li>Usage commercial inclus</li>
+                    <li>Livrable haute-résolution</li>
+                    <li>Direction artistique complète</li>
+                </ul>
+                <a href="#contact" class="btn">Me Contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT ==================== -->
+    <section class="contact" id="contact">
+        <div class="contact-left">
+            <img src="https://images.unsplash.com/photo-1477346611705-65d1883cee1e?w=1200&q=70" alt="Paysage" loading="lazy">
+            <div class="contact-left-overlay"></div>
+            <div class="contact-left-content">
+                <h2>Parlons de votre projet</h2>
+                <p>Montréal, Canada<br>Disponible à l'international</p>
+            </div>
+        </div>
+
+        <div class="contact-right">
+            <div class="contact-right-inner">
+                <span class="tag reveal">Contact</span>
+
+                <form class="form reveal" id="contact-form">
+                    <div class="form-field">
+                        <input type="text" id="f-name" name="name" required placeholder=" ">
+                        <label for="f-name">Votre nom</label>
+                    </div>
+                    <div class="form-field">
+                        <input type="email" id="f-email" name="email" required placeholder=" ">
+                        <label for="f-email">Email</label>
+                    </div>
+                    <div class="form-field">
+                        <select id="f-type" name="type" required>
+                            <option value="" disabled selected>Type de projet</option>
+                            <option value="portrait">Portrait</option>
+                            <option value="mode">Mode & Éditorial</option>
+                            <option value="reportage">Reportage Urbain</option>
+                            <option value="mariage">Mariage</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-field">
+                        <textarea id="f-msg" name="message" rows="4" required placeholder=" "></textarea>
+                        <label for="f-msg">Votre message</label>
+                    </div>
+                    <button type="submit" class="btn btn-fill form-btn" id="form-btn">
+                        <span>Envoyer</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="18" height="18">
+                            <path d="M5 12h14m-7-7l7 7-7 7"/>
+                        </svg>
+                    </button>
+                    <div class="form-ok" id="form-ok">
+                        <p>Merci ! Votre message a été envoyé.</p>
+                    </div>
+                </form>
+
+                <div class="contact-alt reveal">
+                    <p>Ou écrivez directement</p>
+                    <a href="mailto:lea@leavoss.com" class="contact-email">lea@leavoss.com</a>
+                    <div class="contact-socials">
+                        <a href="#">Instagram</a>
+                        <a href="#">Behance</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="foot">
+        <div class="foot-inner">
+            <span class="foot-logo">Léa Voss</span>
+            <span class="foot-copy">© 2024 — Tous droits réservés</span>
+            <a href="#hero" class="foot-top">Haut ↑</a>
+        </div>
+    </footer>
+
+    <!-- Lightbox -->
+    <div class="lb" id="lb">
+        <button class="lb-close" id="lb-close" aria-label="Fermer">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+                <path d="M18 6L6 18M6 6l12 12"/>
+            </svg>
+        </button>
+        <button class="lb-prev" id="lb-prev" aria-label="Précédent">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+                <path d="M19 12H5m7-7l-7 7 7 7"/>
+            </svg>
+        </button>
+        <button class="lb-next" id="lb-next" aria-label="Suivant">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="22" height="22">
+                <path d="M5 12h14m-7-7l7 7-7 7"/>
+            </svg>
+        </button>
+        <div class="lb-body">
+            <img src="" alt="" id="lb-img">
+            <div class="lb-info">
+                <h3 id="lb-title"></h3>
+                <p id="lb-desc"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
